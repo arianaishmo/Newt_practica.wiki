@@ -27,7 +27,7 @@ Escena:
 
 3. Node2D.gd
 * En este script se va actualizando el plano en la escena, según el valor que tenga en ese momento, al dar en la tecla 'arriba'.
-* También se instancia 
+* También se instancia la escena del cuerpo que se estará moviendo al presionar la tecla 'espacio' o 'Enter'.
 
 
 
