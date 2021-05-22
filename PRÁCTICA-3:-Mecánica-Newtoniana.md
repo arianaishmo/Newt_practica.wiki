@@ -61,7 +61,7 @@ _Nota:_ La fuerza normal la hacemos negativa por la configuración del plano coo
 
 _pos = (a * t^2)/2_
 
-*Cuando el ángulo de inclinación es cambiada por el usuario, eliminamos el objeto, esto para que no intervenga con el siguiente experimento.
+* Cuando el ángulo de inclinación es cambiada por el usuario, eliminamos el objeto, esto para que no intervenga con el siguiente experimento.
 
 ![](https://github.com/arianaishmo/Newt_practica/blob/main/ss/free.PNG)
 
