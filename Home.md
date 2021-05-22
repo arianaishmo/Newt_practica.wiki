@@ -1,1 +1,1 @@
-Welcome to the Cinematica_practica wiki!
+DESCRIPCIÓN AL LADO DERECHO, EN PAGES ->->->
